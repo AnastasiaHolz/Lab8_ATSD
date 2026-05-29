@@ -1,0 +1,14 @@
+C:\Users\ADmin\Desktop\АСТД\Lab8\bin\Debug\net9.0\Lab8.exe
+C:\Users\ADmin\Desktop\АСТД\Lab8\bin\Debug\net9.0\Lab8.deps.json
+C:\Users\ADmin\Desktop\АСТД\Lab8\bin\Debug\net9.0\Lab8.runtimeconfig.json
+C:\Users\ADmin\Desktop\АСТД\Lab8\bin\Debug\net9.0\Lab8.dll
+C:\Users\ADmin\Desktop\АСТД\Lab8\bin\Debug\net9.0\Lab8.pdb
+C:\Users\ADmin\Desktop\АСТД\Lab8\obj\Debug\net9.0\Lab8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADmin\Desktop\АСТД\Lab8\obj\Debug\net9.0\Lab8.AssemblyInfoInputs.cache
+C:\Users\ADmin\Desktop\АСТД\Lab8\obj\Debug\net9.0\Lab8.AssemblyInfo.cs
+C:\Users\ADmin\Desktop\АСТД\Lab8\obj\Debug\net9.0\Lab8.csproj.CoreCompileInputs.cache
+C:\Users\ADmin\Desktop\АСТД\Lab8\obj\Debug\net9.0\Lab8.dll
+C:\Users\ADmin\Desktop\АСТД\Lab8\obj\Debug\net9.0\refint\Lab8.dll
+C:\Users\ADmin\Desktop\АСТД\Lab8\obj\Debug\net9.0\Lab8.pdb
+C:\Users\ADmin\Desktop\АСТД\Lab8\obj\Debug\net9.0\Lab8.genruntimeconfig.cache
+C:\Users\ADmin\Desktop\АСТД\Lab8\obj\Debug\net9.0\ref\Lab8.dll
